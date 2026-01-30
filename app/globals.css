@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+.heart-confetti {
+  position: absolute;
+  font-size: 1.4rem;
+  animation: pop 1.6s ease-out forwards;
+  opacity: 0;
+}
+
+@keyframes pop {
+  0% {
+    transform: translate(0, 0) scale(0.3);
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
